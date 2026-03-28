@@ -27,10 +27,6 @@ public class Main {
         paper = paper - 7639;
         System.out.println(paper);
 
-        var Dog = 8.5;
-        var Cat = 6.0;
-        var Paper = 7561154;
-
         System.out.println("Задача 4");
         var friend = 19;
         System.out.println(friend);
@@ -68,9 +64,9 @@ public class Main {
         var employeesInTheCompany = hours / 8;
         System.out.println("Всего работников в компании - " + employeesInTheCompany + " человек");
 
-        var employees1 = 80.0;
+
         var employees2 = 94.0;
-        var totalEmployees = employees1 + employees2;
+        var totalEmployees = employeesInTheCompany + employees2;
         System.out.println("Всего сотрудников если больше на 94 = " + totalEmployees);
 
         var xHours = hours / totalEmployees;
@@ -85,7 +81,7 @@ public class Main {
 
 
 
-        System.out.println("Надеюсь всё правильно!!!");
+        System.out.println("Всё исправил! ");
 
         for (int i = 1; i <= 5; i++) {
             //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
